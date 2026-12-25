@@ -1,6 +1,6 @@
 # GTA-VI-Vodka-Recompile
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lasgnosg.com/GTA-VI-Vodka-Recompile)
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://dasolseh.com/GTA-VI-Vodka-Recompile)
 
 GTA-VI-Vodka-Recompile is a GTA VI-related recompilation project.
 
